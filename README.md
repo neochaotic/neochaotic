@@ -1,5 +1,5 @@
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Alisson Rosa, Principal Engineer, Data and AI. Google Developer Expert in Cloud and AI. 88% lower data lake cost, 68% lower Databricks spend, 40 PB moved to Google Cloud, AgTech data lake built from zero." src="./assets/hero-light.svg" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Alisson Rosa, Staff Engineer, Data Platforms and AI on GCP. Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data and Analytics. 88% lower monthly data lake cost, 68% lower monthly Databricks cost, 40 PB moved to Google Cloud, AgTech data lake built from zero." src="./assets/hero-light.svg" width="100%" /></picture>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <a href="https://neochaotic.github.io/neochaotic/#career-timeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg" /><img alt="Career timeline: 23 years in technology, from IT services to Principal and Staff engineer roles, with client allocations including Google Cloud Professional Services. Opens the interactive version." src="./assets/timeline-light.svg" width="100%" /></picture></a>
+  <a href="https://neochaotic.github.io/neochaotic/#career-timeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg" /><img alt="Career timeline: in technology since 2004, from IT services to Principal and Staff engineer roles, with client allocations including Google Cloud Professional Services. Opens the interactive version." src="./assets/timeline-light.svg" width="100%" /></picture></a>
 </p>
 
 <p>
@@ -26,5 +26,5 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/community-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/community-light.svg" /><img alt="Community: speaker at The Developers Conference (TDC) and DevFest BH, organizer of the Data Analytics Meetup and mentor at Data Science Academy." src="./assets/community-light.svg" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/community-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/community-light.svg" /><img alt="Community: Google Cloud Ambassador in Data and Analytics, speaker at DevFest BH, DevFest Cerrado, DevFest Carajás and The Developers Conference (TDC), organizer of the Data Analytics Meetup and mentor at Data Science Academy." src="./assets/community-light.svg" width="100%" /></picture>
 </p>

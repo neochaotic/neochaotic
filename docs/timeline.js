@@ -15,12 +15,12 @@
     { co: "BySat", lvl: 3, lane: "direct", s: [2018, 8], e: [2019, 3], role: { en: "Senior BI Analyst", pt: "Analista de BI Sênior" } },
     { co: "Prodap", lvl: 4, lane: "direct", s: [2019, 3], e: [2020, 10], role: { en: "Principal Data Engineer", pt: "Principal Data Engineer" } },
     { co: "Engineering", lvl: 4, lane: "direct", s: [2020, 10], e: [2021, 8], role: { en: "Data Architect", pt: "Arquiteto de Dados" } },
-    { co: "Avenue Code", lvl: 5, lane: "direct", s: [2021, 8], e: [2023, 2], role: { en: "Principal Engineer, Data & AI", pt: "Principal Engineer, Data & AI" } },
+    { co: "Avenue Code", lvl: 5, lane: "direct", s: [2021, 8], e: [2023, 2], role: { en: "Principal Data Engineer", pt: "Principal Data Engineer" } },
     { co: "Acerto", lvl: 5, lane: "direct", s: [2023, 3], e: [2024, 7], role: { en: "Senior Data Manager", pt: "Gerente Sênior de Dados" } },
     { co: "RD Station", lvl: 5, lane: "direct", s: [2024, 8], e: [2025, 5], role: { en: "Staff Software Engineer, Data Platform", pt: "Staff Software Engineer, Plataforma de Dados" } },
-    { co: "QI Network", lvl: 5, lane: "direct", s: [2025, 6], e: null, role: { en: "Staff Engineer, Data & AI", pt: "Staff Engineer, Data & AI" } },
+    { co: "Qi Network", lvl: 5, lane: "direct", s: [2025, 6], e: null, role: { en: "Staff Engineer, Data & AI", pt: "Staff Engineer, Data & AI" } },
     { co: "Google Cloud PSO", lvl: 4, lane: "out", s: [2021, 1], e: [2023, 2], role: { en: "Strategic Cloud Engineer", pt: "Strategic Cloud Engineer" } },
-    { co: "Escale", lvl: 5, lane: "out", s: [2026, 5], e: [2026, 10], role: { en: "Staff Engineer, Data & AI", pt: "Staff Engineer, Data & AI" } },
+    { co: "Escale", lvl: 5, lane: "direct", s: [2026, 5], e: [2026, 10], role: { en: "Staff Engineer, Data & AI", pt: "Staff Engineer, Data & AI" } },
   ];
 
   const TEXT = {

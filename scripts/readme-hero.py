@@ -9,14 +9,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTDIR = os.path.join(ROOT, "docs/vendor/inter")
 OUT = os.path.join(ROOT, "assets")
 W, H = 1000, 400
-eyebrow = "GOOGLE DEVELOPER EXPERT · CLOUD & AI"
+eyebrow = "GOOGLE DEVELOPER EXPERT, CLOUD AI · GOOGLE CLOUD AMBASSADOR"
 name = "Alisson Rosa"
-title = "Principal Engineer, Data &amp; AI"
+title = "Staff Engineer, Data Platforms and AI on GCP"
 line = "I design data platforms that cost less and fail less, and lead the teams that run them."
 place = "Belo Horizonte, Brazil"
 stats = [
-    ("88%", "lower data lake cost,", "Azure, Databricks to BigQuery"),
-    ("68%", "lower Databricks spend", "with FinOps cost segmentation"),
+    ("88%", "lower monthly data lake cost,", "Azure, Databricks to BigQuery"),
+    ("68%", "lower monthly Databricks cost", "with FinOps cost segmentation"),
     ("40 PB", "moved to Google Cloud", "largest in Latin America"),
     ("0 to 1", "AgTech data lake built,", "company later acquired"),
 ]
@@ -40,8 +40,8 @@ for t, c in themes.items():
     css = ff + "text{font-family:I,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-feature-settings:'tnum'}"
     x0 = 56
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">',
-             f'<title id="t">Alisson Rosa, Principal Engineer, Data &amp; AI</title>',
-             f'<desc id="d">Google Developer Expert in Cloud and AI. 88% lower data lake cost moving Azure and Databricks to BigQuery; 68% lower Databricks spend; 40 PB moved to Google Cloud; AgTech data lake built from zero, company later acquired.</desc>',
+             f'<title id="t">Alisson Rosa, Staff Engineer, Data Platforms and AI on GCP</title>',
+             f'<desc id="d">Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data and Analytics. 88% lower monthly data lake cost moving Azure and Databricks to BigQuery; 68% lower monthly Databricks cost; 40 PB moved to Google Cloud; AgTech data lake built from zero, company later acquired.</desc>',
              f'<style>{css}</style>',
              f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="16" fill="{c["bg"]}" stroke="{c["border"]}"/>',
              f'<text x="{x0}" y="72" font-size="12" font-weight="500" letter-spacing="1.6" fill="{c["accent"]}">{esc(eyebrow)}</text>',
