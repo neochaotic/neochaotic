@@ -1,5 +1,5 @@
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Alisson Rosa, Staff Engineer, Data Platforms and AI on GCP. Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data and Analytics. 88% lower monthly data lake cost, 68% lower monthly Databricks cost, 40 PB moved to Google Cloud, AgTech data lake built from zero." src="./assets/hero-light.svg" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Alisson Rosa, Staff/Principal Engineer, Data Platforms and AI on GCP. Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data and Analytics. 88% lower monthly data lake cost, 68% lower monthly Databricks cost, 40 PB moved to Google Cloud, AgTech data lake built from zero." src="./assets/hero-light.svg" width="100%" /></picture>
 </p>
 
 <p align="center">

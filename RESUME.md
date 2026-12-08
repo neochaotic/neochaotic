@@ -1,12 +1,12 @@
 # Alisson Rosa
 
-**Staff Engineer, Data Platforms and AI on GCP** · Google Developer Expert, Cloud AI · Google Cloud Ambassador, Data & Analytics  
+**Staff/Principal Engineer, Data Platforms and AI on GCP** · Google Developer Expert, Cloud AI · Google Cloud Ambassador, Data & Analytics  
 Belo Horizonte, MG, Brazil · Open to remote  
 [alisson.david.rosa@gmail.com](mailto:alisson.david.rosa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alissonrosa/) · [GitHub](https://github.com/neochaotic) · [Interactive CV](https://neochaotic.github.io/neochaotic/) · [PDF](https://neochaotic.github.io/neochaotic/Alisson_Rosa_CV_EN.pdf) · [PDF em português](https://neochaotic.github.io/neochaotic/Alisson_Rosa_CV_PT.pdf)
 
 ## Summary
 
-Staff Engineer for data platforms and AI on Google Cloud. A data and software engineer for more than 10 years, working in IT since 2004, who has also led teams and founded technology companies. Current focus: AI agent architecture. Hands-on with Go, Python, SQL and Spark, mostly on GCP (BigQuery, Dataflow, Vertex AI, GKE), from high-volume pipelines to agentic systems with RAG, MCP and Gemini. Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data & Analytics. Creator of Dexaflow, an open source workflow orchestrator in Go compatible with Apache Airflow.
+Staff/Principal Engineer for data platforms and AI on Google Cloud. A data and software engineer for more than 10 years, working in IT since 2004, who has also led teams and founded technology companies. Current focus: AI agent architecture. Hands-on with Go, Python, SQL and Spark, mostly on GCP (BigQuery, Dataflow, Vertex AI, GKE), from high-volume pipelines to agentic systems with RAG, MCP and Gemini. Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data & Analytics. Creator of Dexaflow, an open source workflow orchestrator in Go compatible with Apache Airflow.
 
 ## Selected Results
 
@@ -60,11 +60,15 @@ Staff Engineer for data platforms and AI on Google Cloud. A data and software en
 - Media engineering: audio and video processing and dubbing synchronization.
 
 ### Tech Lead, Staff Software Engineer, Data Platform
-*RD Station, Florianópolis, Brazil (remote)* · Aug 2024 to May 2025
+*RD Station, Florianópolis, Brazil (remote)* · Jan 2025 to May 2025
 
 - Assessed data lake platform maturity and raised the bar for pull request reviews.
 - Studied the impact of moving from BigQuery on-demand to BigQuery editions.
 - Designed a real-time architecture for transactional and analytical workloads.
+
+### Specialist Software Engineer, Data Platform
+*RD Station, Florianópolis, Brazil (remote)* · Aug 2024 to Jan 2025
+
 - Migrated legacy workloads to the new data lake; maintained Apache Beam pipelines; moved Dataflow Flex Templates built with Bazel to Artifact Registry (Python, Go, Java).
 
 ### Senior Data Manager, Engineering and Platform
@@ -111,7 +115,9 @@ Staff Engineer for data platforms and AI on Google Cloud. A data and software en
 
 ### Earlier experience
 
+- Founder, Conserta AI (Jul 2017 to Sep 2018): bootstrapped startup offering an AI chatbot as an assistant for equipment diagnosis and repair.
 - BI Analyst and Python Developer, freelance (Nov 2014 to Jul 2018): BI and data engineering projects as a contractor, including a retail client.
+- Business Intelligence Analyst, MD2 Consultoria (Apr 2016 to Aug 2016): DataStage ETL for MDM and BI projects.
 - Professor, Data Structures, Federal Institute of Minas Gerais (IFMG) (May 2015 to Apr 2016).
 - Owner, Neotec, IT services (Jan 2009 to Dec 2014); IT Technician, Astecon (Aug 2004 to Jun 2008).
 
@@ -149,4 +155,4 @@ Staff Engineer for data platforms and AI on Google Cloud. A data and software en
 
 ## Languages
 
-Portuguese (native), English (intermediate, B2), Spanish (elementary)
+Portuguese (native), English (intermediate, B2), Spanish (basic)

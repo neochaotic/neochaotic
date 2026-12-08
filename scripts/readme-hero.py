@@ -11,7 +11,7 @@ OUT = os.path.join(ROOT, "assets")
 W, H = 1000, 400
 eyebrow = "GOOGLE DEVELOPER EXPERT, CLOUD AI · GOOGLE CLOUD AMBASSADOR"
 name = "Alisson Rosa"
-title = "Staff Engineer, Data Platforms and AI on GCP"
+title = "Staff/Principal Engineer, Data Platforms and AI on GCP"
 line = "I design data platforms that cost less and fail less, and lead the teams that run them."
 place = "Belo Horizonte, Brazil"
 stats = [
@@ -40,7 +40,7 @@ for t, c in themes.items():
     css = ff + "text{font-family:I,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-feature-settings:'tnum'}"
     x0 = 56
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">',
-             f'<title id="t">Alisson Rosa, Staff Engineer, Data Platforms and AI on GCP</title>',
+             f'<title id="t">Alisson Rosa, Staff/Principal Engineer, Data Platforms and AI on GCP</title>',
              f'<desc id="d">Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data and Analytics. 88% lower monthly data lake cost moving Azure and Databricks to BigQuery; 68% lower monthly Databricks cost; 40 PB moved to Google Cloud; AgTech data lake built from zero, company later acquired.</desc>',
              f'<style>{css}</style>',
              f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="16" fill="{c["bg"]}" stroke="{c["border"]}"/>',
