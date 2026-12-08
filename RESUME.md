@@ -140,7 +140,7 @@ Staff/Principal Engineer for data platforms and AI on Google Cloud. A data and s
 ## Education
 
 - Postgraduate specialization, Business Intelligence · Pontifical Catholic University of Minas Gerais (PUC Minas) · 2016
-- Technology degree, Internet Systems · Faculdades Promove · 2014
+- Undergraduate degree in Technology (Tecnólogo), Internet Systems · Faculdades Promove · 2014
 
 ## Recognition and Community
 
