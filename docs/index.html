@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alisson Rosa, Principal Engineer · Data &amp; AI · Agentic Architect (ATS Curriculum Vitae)</title>
-  <meta name="description" content="Resume of Alisson Rosa, Principal Engineer (Data &amp; AI), Agentic Architect, Google Developer Expert (Cloud &amp; AI)." />
+  <title>Alisson Rosa, Staff Engineer, Data Platforms and AI on GCP (Resume)</title>
+  <meta name="description" content="Resume of Alisson Rosa, Staff Engineer for data platforms and AI on GCP, Google Developer Expert in Cloud AI and Google Cloud Ambassador in Data &amp; Analytics." />
   <style>
     @font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(./vendor/inter/inter-latin-400-normal.woff2) format("woff2")}
     @font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(./vendor/inter/inter-latin-500-normal.woff2) format("woff2")}
@@ -308,6 +308,9 @@
     .exp-title { font-size: 0.92rem; font-weight: 600; color: var(--text); }
     .exp-dates { font-size: 0.82rem; color: var(--text-muted); font-feature-settings: "tnum"; }
     .exp-desc { font-size: 0.86rem; color: var(--text-muted); line-height: 1.55; margin-top: 0.15rem; }
+    ul.exp-desc { padding-left: 1.1rem; margin-bottom: 0; }
+    ul.exp-desc li { margin-top: 0.12rem; }
+    .plain-list { padding-left: 1.1rem; margin: 0; font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; }
 
     /* =========================================================================
        ATS 1-COLUMN MODE (Single-Column Harvard/Executive Standard for Parsers)
@@ -348,102 +351,55 @@
        ========================================================================= */
     @media screen { a.ext::after { content: " \2197"; } }
     @media print {
+      /* Plain single-column document: one reading order, real text, standard
+         section names, no columns or cards, so resume parsers read it top down. */
       *, body { font-feature-settings: normal !important; letter-spacing: normal !important; }
-      @page { margin: 6.5mm 11mm; size: A4; }
+      @page { margin: 12mm 14mm; size: A4; }
       :root, html, html.dark, html.light {
-        --bg: #ffffff !important;
-        --surface: #ffffff !important;
-        --surface-elevated: #ffffff !important;
-        --border: #cbd5e1 !important;
-        --border-strong: #94a3b8 !important;
-        --text: #000000 !important;
-        --text-secondary: #111111 !important;
-        --text-muted: #222222 !important;
-        --accent: #000000 !important;
-        --accent-emerald: #000000 !important;
-        --accent-purple: #000000 !important;
-        --accent-amber: #000000 !important;
+        --bg: #ffffff !important; --surface: #ffffff !important; --surface-elevated: #ffffff !important;
+        --border: #cbd5e1 !important; --border-strong: #94a3b8 !important;
+        --text: #000000 !important; --text-secondary: #111111 !important; --text-muted: #222222 !important;
+        --accent: #000000 !important; --accent-emerald: #000000 !important; --accent-purple: #000000 !important; --accent-amber: #000000 !important;
       }
-      body {
-        background: #ffffff !important;
-        color: #000000 !important;
-        padding: 0 !important;
-        font-size: 7.9pt !important;
-        line-height: 1.21 !important;
-      }
-      .toolbar, .privacy-pill, .badge-row { display: none !important; }
-      .timeline-wrap { display: none !important; }
-      .exp-list { gap: 0.1rem !important; }
-      .exp-item:nth-child(n+5) .exp-desc { display: none !important; }
-      .exp-list { display: grid !important; grid-template-columns: 1fr 1fr; column-gap: 1.2rem !important; }
-      .exp-item:nth-child(-n+4) { grid-column: 1 / -1; }
-      .exp-title { font-size: 7.6pt !important; color: #000 !important; }
-      .exp-dates { font-size: 7.2pt !important; color: #222 !important; }
-      .exp-desc { font-size: 7.3pt !important; color: #111 !important; line-height: 1.17 !important; margin-top: 0 !important; }
-
+      body { background: #fff !important; color: #000 !important; padding: 0 !important; font-size: 9.5pt !important; line-height: 1.32 !important; }
+      .toolbar, .privacy-pill, .badge-row, .timeline-wrap, .card-tag, .card-footer, .no-print { display: none !important; }
       .container { max-width: 100% !important; }
-      .dossier {
-        box-shadow: none !important;
-        border: none !important;
-        padding: 0 !important;
-        background: #ffffff !important;
-      }
-      .header, body.ats-mode .header {
-        flex-direction: column !important;
-        gap: 0.05rem !important;
-        padding-bottom: 0.22rem !important;
-        border-bottom: 1.5px solid #000000 !important;
-      }
-      h1 { font-size: 14pt !important; color: #000000 !important; }
-      .headline { font-size: 8.8pt !important; color: #000000 !important; margin-top: 0.02rem !important; }
-      .location { font-size: 7.6pt !important; color: #222222 !important; margin-top: 0.01rem !important; }
-      .contact-box, body.ats-mode .contact-box {
-        align-items: center !important;
-        flex-direction: row !important;
-        flex-wrap: wrap !important;
-        gap: 0.3rem !important;
-        font-size: 7pt !important;
-        margin-top: 0.03rem !important;
-      }
-      .contact-box a { color: #000000 !important; border: none !important; }
-      .section { margin-top: 0.25rem !important; }
-      .section-title {
-        color: #000000 !important;
-        font-size: 7.8pt !important;
-        border-bottom: 1px solid #000000 !important;
-        padding-bottom: 0.02rem !important;
-        margin-bottom: 0.12rem !important;
-      }
+      .dossier { box-shadow: none !important; border: none !important; padding: 0 !important; background: #fff !important; }
+      a { color: #000 !important; text-decoration: none !important; border: none !important; }
+
+      .header, body.ats-mode .header { display: block !important; padding-bottom: 6pt !important; border-bottom: 1pt solid #000 !important; }
+      h1 { font-size: 20pt !important; line-height: 1.15 !important; color: #000 !important; margin: 0 !important; }
+      .headline { font-size: 10.5pt !important; font-weight: 600 !important; color: #000 !important; margin-top: 3pt !important; }
+      .location { font-size: 10pt !important; color: #000 !important; margin-top: 2pt !important; }
+      .contact-box, body.ats-mode .contact-box { display: block !important; font-size: 10pt !important; margin-top: 2pt !important; }
+      .contact-box a { display: inline !important; }
+      .contact-box a + a::before { content: " | "; }
+
+      .section { margin-top: 9pt !important; }
+      .section-title { color: #000 !important; font-size: 11pt !important; font-weight: 700 !important; text-transform: uppercase !important;
+        border-bottom: 0.75pt solid #000 !important; padding-bottom: 1.5pt !important; margin-bottom: 5pt !important; break-after: avoid; }
       .section-title::after { display: none !important; }
-      .grid-2, .grid-3, body.ats-mode .grid-2, body.ats-mode .grid-3 {
-        display: block !important;
-        gap: 0 !important;
-      }
-      .keywords-block, body.ats-mode .keywords-block { gap: 0.09rem !important; }
-      .card, .keywords-block, body.ats-mode .card, body.ats-mode .keywords-block {
-        background: #ffffff !important;
-        border: none !important;
-        border-left: none !important;
-        padding: 0 !important;
-        margin-bottom: 0.13rem !important;
-        break-inside: avoid;
-      }
-      .card-tag { color: #333333 !important; font-size: 6.4pt !important; margin-bottom: 0.01rem !important; }
-      .card h3 { color: #000000 !important; font-size: 7.9pt !important; margin-bottom: 0.01rem !important; }
-      .card p, .card li, .summary-text, .keywords-block p { color: #111111 !important; font-size: 7.4pt !important; line-height: 1.17 !important; }
-      strong, b, .summary-text strong, .keywords-block strong, .card p strong, .card li strong {
-        color: #000000 !important;
-        font-weight: 700 !important;
-      }
-      .card-footer {
-        border-top: none !important;
-        margin-top: 0.01rem !important;
-        padding-top: 0 !important;
-        font-size: 6.8pt !important;
-        color: #222222 !important;
-      }
-      .card-footer a { color: #000000 !important; }
-      code { border: none !important; padding: 0 !important; background: transparent !important; color: #000000 !important; font-size: inherit !important; font-weight: 700 !important; }
+      .summary-text, .keywords-block p, .card p, .card li, .exp-desc, .exp-desc li, .plain-list, .plain-list li {
+        font-size: 9.5pt !important; line-height: 1.32 !important; color: #000 !important; }
+      .keywords-block, body.ats-mode .keywords-block { display: block !important; border: none !important; padding: 0 !important; margin: 0 !important; background: #fff !important; }
+      .keywords-block p { margin: 0 0 3pt 0 !important; }
+
+      .exp-list { display: block !important; }
+      .exp-item { margin-top: 5pt !important; }
+      .exp-desc li { break-inside: avoid; }
+      .exp-item:first-child { margin-top: 0 !important; }
+      .exp-head { display: flex !important; flex-wrap: nowrap !important; justify-content: space-between !important; gap: 10pt !important; break-after: avoid; }
+      .exp-title { font-size: 10.5pt !important; font-weight: 700 !important; color: #000 !important; }
+      .exp-dates { font-size: 10pt !important; color: #000 !important; white-space: nowrap !important; }
+      ul.exp-desc, .plain-list { margin: 2pt 0 0 0 !important; padding-left: 13pt !important; }
+      ul.exp-desc li, .plain-list li { margin: 0 !important; }
+
+      .grid-2, .grid-3, body.ats-mode .grid-2, body.ats-mode .grid-3 { display: block !important; }
+      .card, body.ats-mode .card { background: #fff !important; border: none !important; padding: 0 !important; margin: 0 0 4pt 0 !important; break-inside: avoid; }
+      .card h3 { color: #000 !important; font-size: 10.5pt !important; font-weight: 700 !important; margin: 0 0 1pt 0 !important; }
+      .card p { margin: 0 !important; }
+      strong, b { color: #000 !important; font-weight: 700 !important; }
+      code { border: none !important; padding: 0 !important; background: transparent !important; color: #000 !important; font: inherit !important; }
     }
   </style>
 </head>
@@ -471,13 +427,13 @@
       <header class="header">
         <div>
           <div class="badge-row">
-            <span>GOOGLE DEVELOPER EXPERT (CLOUD &amp; AI)</span>
+            <span>GOOGLE DEVELOPER EXPERT, CLOUD AI</span>
             <span>·</span>
-            <span>GEMINI PRODUCT FEEDBACK COLLABORATOR</span>
+            <span>GOOGLE CLOUD AMBASSADOR, DATA &amp; ANALYTICS</span>
           </div>
           <h1>Alisson Rosa</h1>
-          <p class="headline" data-en="Principal Engineer, Data &amp; AI  |  Agentic Architect  |  Google Developer Expert (Cloud &amp; AI)" data-pt="Principal Engineer, Data &amp; AI  |  Arquiteto de Sistemas Agênticos  |  Google Developer Expert (Cloud &amp; AI)">
-            Principal Engineer, Data &amp; AI  |  Agentic Architect  |  Google Developer Expert (Cloud &amp; AI)
+          <p class="headline" data-en="Staff Engineer, Data Platforms and AI on GCP  |  Google Developer Expert, Cloud AI  |  Google Cloud Ambassador, Data &amp; Analytics" data-pt="Staff/Principal Engineer, Plataformas de Dados e IA em GCP  |  Google Developer Expert, Cloud AI  |  Google Cloud Ambassador, Data &amp; Analytics">
+            Staff Engineer, Data Platforms and AI on GCP  |  Google Developer Expert, Cloud AI  |  Google Cloud Ambassador, Data &amp; Analytics
           </p>
           <p class="location" data-en="Belo Horizonte, MG, Brazil (Global / Remote)" data-pt="Belo Horizonte, MG, Brasil (Atuação Global / Remoto)">
             Belo Horizonte, MG, Brazil (Global / Remote)
@@ -495,18 +451,18 @@
 
       <!-- 01. PROFESSIONAL SUMMARY -->
       <section class="section">
-        <h2 class="section-title" data-en="Professional Summary" data-pt="Resumo Profissional">
-          Professional Summary
+        <h2 class="section-title" data-en="Summary" data-pt="Resumo">
+          Summary
         </h2>
-        <p class="summary-text" data-en="Principal Engineer, Data &amp; AI Architect, and Technical Leader with extensive experience designing cloud-native data platforms, distributed backends, and production agentic AI systems. Recognized by Google as a Google Developer Expert (GDE) in Cloud &amp; AI and active contributor in Gemini early-access product feedback programs. Track record includes cutting Fintech Data Lake costs by 88% (Azure and Databricks to BigQuery), cutting Databricks spend by 68% with FinOps cost segmentation, working on Latin America's largest big data migration to GCP (40 PB) alongside Google Professional Services (PSO), and building from scratch the Americas' largest livestock Data Lake (AWS to GCP) that catalyzed an acquisition by a European group." data-pt="Principal Engineer, Arquiteto de Dados &amp; IA e Líder Técnico com sólida experiência no desenho de plataformas de dados cloud-native, sistemas distribuídos e arquiteturas de IA Agêntica em produção. Reconhecido pelo Google como Google Developer Expert (GDE) em Cloud &amp; AI e colaborador ativo nos programas de feedback de produto do Gemini. Histórico comprovado inclui redução de 88% em custos de Data Lake em Fintech (de Azure e Databricks para BigQuery), redução de 68% em custos Databricks com FinOps e segmentação de custos, atuação na maior migração de big data da América Latina para GCP (40 PB) junto ao Google Professional Services (PSO), e fundação do zero do maior Data Lake de pecuária das Américas (AWS para GCP), alavancando a aquisição da empresa por um grupo europeu.">
-          Principal Engineer, Data &amp; AI Architect, and Technical Leader with extensive experience designing cloud-native data platforms, distributed backends, and production agentic AI systems. Recognized by Google as a <strong>Google Developer Expert (GDE) in Cloud &amp; AI</strong> and active contributor in <strong>Gemini early-access product feedback programs</strong>. Track record includes cutting Fintech Data Lake costs by <strong>88%</strong> (Azure and Databricks to BigQuery), cutting Databricks spend by <strong>68%</strong> with FinOps cost segmentation, working on Latin America's largest big data migration to GCP (<strong>40 PB</strong>) alongside <strong>Google Professional Services (PSO)</strong>, and building from scratch the Americas' largest livestock Data Lake (AWS to GCP) that catalyzed an acquisition by a European group.
+        <p class="summary-text" data-en="Staff Engineer for data platforms and AI on Google Cloud. A data and software engineer for more than 10 years, working in IT since 2004, who has also led teams and founded technology companies. Current focus: AI agent architecture. Hands-on with Go, Python, SQL and Spark, mostly on GCP (BigQuery, Dataflow, Vertex AI, GKE), from high-volume pipelines to agentic systems with RAG, MCP and Gemini. Results include an &lt;strong&gt;88%&lt;/strong&gt; cut in data lake monthly cloud cost (Azure and Databricks to BigQuery), a &lt;strong&gt;68%&lt;/strong&gt; cut in monthly Databricks cost with FinOps, a &lt;strong&gt;30%&lt;/strong&gt; cut in annual cloud cost in a multicloud environment, and the largest big data migration in Latin America (&lt;strong&gt;40 PB&lt;/strong&gt;) with &lt;strong&gt;Google Cloud Professional Services&lt;/strong&gt;. &lt;strong&gt;Google Developer Expert in Cloud AI&lt;/strong&gt; and &lt;strong&gt;Google Cloud Ambassador in Data &amp;amp; Analytics&lt;/strong&gt;. Creator of Dexaflow, an open source workflow orchestrator in Go compatible with Apache Airflow." data-pt="Staff/Principal Engineer de plataformas de dados e IA em Google Cloud. Engenheiro de dados e software há mais de 10 anos, em TI desde 2004, também liderei times e fundei empresas de tecnologia. Foco atual: arquitetura de agentes de IA. No código, trabalho com Go, Python, SQL e Spark, principalmente em GCP (BigQuery, Dataflow, Vertex AI, GKE), de pipelines de alto volume a sistemas agênticos com RAG, MCP e Gemini. Resultados incluem redução de &lt;strong&gt;88%&lt;/strong&gt; no custo mensal de cloud do Data Lake (Azure e Databricks para BigQuery), &lt;strong&gt;68%&lt;/strong&gt; no custo mensal de Databricks com FinOps, &lt;strong&gt;30%&lt;/strong&gt; no custo anual de nuvem em ambiente multicloud e a maior migração de Big Data da América Latina (&lt;strong&gt;40 PB&lt;/strong&gt;) com o &lt;strong&gt;Google Cloud Professional Services&lt;/strong&gt;. &lt;strong&gt;Google Developer Expert em Cloud AI&lt;/strong&gt; e &lt;strong&gt;Google Cloud Ambassador em Data &amp;amp; Analytics&lt;/strong&gt;. Criador do Dexaflow, orquestrador de workflows open source em Go compatível com o Apache Airflow.">
+          Staff Engineer for data platforms and AI on Google Cloud. A data and software engineer for more than 10 years, working in IT since 2004, who has also led teams and founded technology companies. Current focus: AI agent architecture. Hands-on with Go, Python, SQL and Spark, mostly on GCP (BigQuery, Dataflow, Vertex AI, GKE), from high-volume pipelines to agentic systems with RAG, MCP and Gemini. Results include an <strong>88%</strong> cut in data lake monthly cloud cost (Azure and Databricks to BigQuery), a <strong>68%</strong> cut in monthly Databricks cost with FinOps, a <strong>30%</strong> cut in annual cloud cost in a multicloud environment, and the largest big data migration in Latin America (<strong>40 PB</strong>) with <strong>Google Cloud Professional Services</strong>. <strong>Google Developer Expert in Cloud AI</strong> and <strong>Google Cloud Ambassador in Data &amp; Analytics</strong>. Creator of Dexaflow, an open source workflow orchestrator in Go compatible with Apache Airflow.
         </p>
       </section>
 
       <!-- 02. CORE COMPETENCIES & TECHNICAL SKILLS -->
       <section class="section">
-        <h2 class="section-title" data-en="Core Competencies &amp; Technical Skills" data-pt="Competências Essenciais &amp; Habilidades Técnicas">
-          Core Competencies &amp; Technical Skills
+        <h2 class="section-title" data-en="Skills" data-pt="Competências">
+          Skills
         </h2>
         <div class="keywords-block">
           <p data-en="<strong>Programming &amp; Distributed Systems:</strong> Go (Golang), Python, Rust, SQL, gRPC, Protocol Buffers (Protobuf), Optimistic Concurrency Control, Distributed Scheduling, Microservices, REST APIs, Linux." data-pt="<strong>Programação &amp; Sistemas Distribuídos:</strong> Go (Golang), Python, Rust, SQL, gRPC, Protocol Buffers (Protobuf), Controle de Concorrência Otimista, Orquestração Distribuída, Microsserviços, REST APIs, Linux.">
@@ -524,111 +480,91 @@
         </div>
       </section>
 
-      <!-- 03. SELECTED ENTERPRISE CASE STUDIES & MEASURABLE IMPACT -->
-      <section class="section">
-        <h2 class="section-title" data-en="Selected Enterprise Case Studies &amp; Measurable Impact" data-pt="Casos de Sucesso Corporativos &amp; Impacto Mensurável">
-          Selected Enterprise Case Studies &amp; Measurable Impact
-        </h2>
-        <div class="grid-2">
-          <div class="card">
-            <div>
-              <div class="card-tag" data-en="FinOps &amp; Cloud Migration · Brazilian Fintech" data-pt="FinOps &amp; Migração Cloud · Fintech Brasileira">FinOps &amp; Cloud Migration · Brazilian Fintech</div>
-              <h3 data-en="88% Data Lake Cost Reduction (Azure and Databricks to BigQuery)" data-pt="Redução de 88% em Custos de Data Lake (Azure e Databricks para BigQuery)">88% Data Lake Cost Reduction (Azure and Databricks to BigQuery)</h3>
-              <p data-en="Architected and led the migration of an enterprise Data Lake from Azure and Databricks to Google BigQuery at a Brazilian Fintech, achieving an 88% reduction in infrastructure cost while improving query SLA and data governance." data-pt="Projetou e liderou a migração de um Data Lake corporativo de Azure e Databricks para Google BigQuery em uma Fintech brasileira, alcançando 88% de redução em custos de infraestrutura com ganho de SLA e governança.">
-                Architected and led the migration of an enterprise Data Lake from Azure and Databricks to Google BigQuery at a Brazilian Fintech, achieving an <strong>88% reduction</strong> in infrastructure cost while improving query SLA and data governance.
-              </p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div>
-              <div class="card-tag" data-en="FinOps &amp; Platform Modernization · Databricks" data-pt="FinOps &amp; Modernização de Plataforma · Databricks">FinOps &amp; Platform Modernization · Databricks</div>
-              <h3 data-en="68% Databricks Cost Reduction with FinOps" data-pt="Redução de 68% em Custos Databricks com FinOps">68% Databricks Cost Reduction with FinOps</h3>
-              <p data-en="Cut Databricks cost by 68% on a multi-tenant data platform by rolling out FinOps with per-tenant cost segmentation, while modernizing it with AWS DMS, S3, Databricks Serverless, dbt and Airflow." data-pt="Reduziu 68% do custo de Databricks em uma plataforma de dados multi-tenant com FinOps e segmentação de custos por tenant, modernizando a plataforma com AWS DMS, S3, Databricks Serverless, dbt e Airflow.">
-                Cut Databricks cost by <strong>68%</strong> on a multi-tenant data platform by rolling out FinOps with per-tenant cost segmentation, while modernizing it with AWS DMS, S3, Databricks Serverless, dbt and Airflow.
-              </p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div>
-              <div class="card-tag" data-en="LatAm-Scale Program &amp; Google PSO" data-pt="Programa Escala LatAm &amp; Google PSO">LatAm-Scale Program &amp; Google PSO</div>
-              <h3 data-en="40 PB Big Data Migration with Google PSO" data-pt="Migração de Big Data de 40 PB com o Google PSO">40 PB Big Data Migration with Google PSO</h3>
-              <p data-en="As a partner engineer with Google Cloud Professional Services (PSO), worked on the largest big data migration in Latin America, moving 40 PB from Hadoop to Google Cloud with Dataproc, Dataflow, Data Fusion, BigQuery and Pub/Sub, then on further PSO engagements in Brazil." data-pt="Como partner engineer do Google Cloud Professional Services (PSO), atuou na maior migração de big data da América Latina, movendo 40 PB de Hadoop para o Google Cloud com Dataproc, Dataflow, Data Fusion, BigQuery e Pub/Sub, e depois em outros projetos do PSO no Brasil.">
-                As a partner engineer with <strong>Google Cloud Professional Services (PSO)</strong>, worked on the largest big data migration in Latin America, moving <strong>40 PB</strong> from Hadoop to Google Cloud with Dataproc, Dataflow, Data Fusion, BigQuery and Pub/Sub, then on further PSO engagements in Brazil.
-              </p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div>
-              <div class="card-tag" data-en="Greenfield AgTech Platform · European M&amp;A Exit" data-pt="Plataforma AgTech Greenfield · Aquisição Europeia (M&amp;A)">Greenfield AgTech Platform · European M&amp;A Exit</div>
-              <h3 data-en="Americas' Largest Livestock Data Lake, then a European Acquisition" data-pt="Maior Data Lake de Pecuária das Américas e Aquisição Europeia">Americas' Largest Livestock Data Lake, then a European Acquisition</h3>
-              <p data-en="Founded and architected from scratch an AgTech Data Lake on AWS and subsequently led its migration to GCP, establishing the largest livestock data platform in the Americas, driving revenue growth and enabling the company's acquisition by a European group." data-pt="Construiu do zero um Data Lake na AWS no setor de agropecuária e posteriormente liderou sua migração para o GCP, consolidando a maior base de dados de pecuária das Américas, alavancando as receitas da empresa brasileira e viabilizando sua aquisição por um grupo europeu.">
-                Founded and architected from scratch an AgTech Data Lake on AWS and subsequently led its migration to GCP, establishing the largest livestock data platform in the Americas, driving revenue growth and enabling the company's acquisition by a European group.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 04. EXPERIENCE -->
+      <!-- 03. EXPERIENCE -->
       <section class="section">
         <h2 class="section-title" data-en="Experience" data-pt="Experiência">Experience</h2>
         <div class="timeline-wrap" aria-hidden="true"><div id="career-timeline" class="timeline"></div></div>
         <div class="exp-list">
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="Staff Engineer, Data &amp; AI" data-pt="Staff Engineer, Data &amp; AI">Staff Engineer, Data &amp; AI</span> · QI Network</span>
-              <span class="exp-dates" data-en="Jun 2025 to Present" data-pt="jun 2025 a atual">Jun 2025 to Present</span>
+              <span class="exp-title"><span data-en="Staff Engineer, Data &amp; AI" data-pt="Staff Engineer, Data &amp; AI">Staff Engineer, Data &amp; AI</span> · Qi Network (Google Cloud Premier Partner)</span>
+              <span class="exp-dates" data-en="Oct 2026 to Present" data-pt="out 2026 a atual">Oct 2026 to Present</span>
             </div>
-            <p class="exp-desc" data-en="FinOps assessment targeting 30% lower multicloud spend; client allocation that cut Databricks cost by 68% with cost segmentation." data-pt="Assessment de FinOps com meta de 30% de redução em multicloud; alocação em cliente com redução de 68% no custo de Databricks.">FinOps assessment targeting 30% lower multicloud spend; client allocation that cut Databricks cost by 68% with cost segmentation.</p>
+            <ul class="exp-desc" data-en="&lt;li&gt;Architecture of an AI agent platform on Google Cloud with Gemini Enterprise and Vertex AI.&lt;/li&gt;&lt;li&gt;Agent development with ADK in Python and Go.&lt;/li&gt;&lt;li&gt;Agentic BI and agentic data warehouse on BigQuery.&lt;/li&gt;&lt;li&gt;Semantic layer built with Knowledge Catalog, dbt and MetricFlow.&lt;/li&gt;" data-pt="&lt;li&gt;Arquitetura de plataforma de agentes de IA em Google Cloud com Gemini Enterprise e Vertex AI.&lt;/li&gt;&lt;li&gt;Desenvolvimento de agentes com ADK em Python e Go.&lt;/li&gt;&lt;li&gt;BI agêntico e Data Warehouse agêntico sobre BigQuery.&lt;/li&gt;&lt;li&gt;Camada semântica com Knowledge Catalog, dbt e MetricFlow.&lt;/li&gt;"><li>Architecture of an AI agent platform on Google Cloud with Gemini Enterprise and Vertex AI.</li><li>Agent development with ADK in Python and Go.</li><li>Agentic BI and agentic data warehouse on BigQuery.</li><li>Semantic layer built with Knowledge Catalog, dbt and MetricFlow.</li></ul>
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="Staff Software Engineer, Data Platform" data-pt="Staff Software Engineer, Plataforma de Dados">Staff Software Engineer, Data Platform</span> · RD Station</span>
+              <span class="exp-title"><span data-en="Principal Engineer, Dexaflow" data-pt="Principal Engineer, Dexaflow">Principal Engineer, Dexaflow</span> · Dexadata</span>
+              <span class="exp-dates" data-en="Jan 2026 to Present" data-pt="jan 2026 a atual">Jan 2026 to Present</span>
+            </div>
+            <ul class="exp-desc" data-en="&lt;li&gt;Develop Dexaflow, an open source workflow orchestrator compatible with Airflow DAGs, UI and REST API, running one Kubernetes pod per task.&lt;/li&gt;&lt;li&gt;Stack: Go, Python, gRPC, PostgreSQL, Redis, Kubernetes (GKE), Helm, Prometheus, OpenTelemetry, BigQuery.&lt;/li&gt;" data-pt="&lt;li&gt;Desenvolvo o Dexaflow, orquestrador de workflows open source compatível com DAGs, UI e API REST do Airflow, com um pod por tarefa em Kubernetes.&lt;/li&gt;&lt;li&gt;Stack: Go, Python, gRPC, PostgreSQL, Redis, Kubernetes (GKE), Helm, Prometheus, OpenTelemetry, BigQuery.&lt;/li&gt;"><li>Develop Dexaflow, an open source workflow orchestrator compatible with Airflow DAGs, UI and REST API, running one Kubernetes pod per task.</li><li>Stack: Go, Python, gRPC, PostgreSQL, Redis, Kubernetes (GKE), Helm, Prometheus, OpenTelemetry, BigQuery.</li></ul>
+          </div>
+          <div class="exp-item">
+            <div class="exp-head">
+              <span class="exp-title"><span data-en="Staff Engineer, Data &amp; AI" data-pt="Staff Engineer, Data &amp; AI">Staff Engineer, Data &amp; AI</span> · Escale</span>
+              <span class="exp-dates" data-en="May 2026 to Oct 2026" data-pt="mai 2026 a out 2026">May 2026 to Oct 2026</span>
+            </div>
+            <ul class="exp-desc" data-en="&lt;li&gt;Led a 68% reduction in monthly Databricks cost on a multi-tenant platform, rolling out FinOps and cost segmentation.&lt;/li&gt;&lt;li&gt;Modernized the data platform with AWS DMS, S3, Databricks Serverless, dbt and Airflow.&lt;/li&gt;&lt;li&gt;Ran the Looker BI platform, a LookML semantic layer, an MCP server and data agents.&lt;/li&gt;&lt;li&gt;Built and maintained Go APIs on AWS Lambda.&lt;/li&gt;&lt;li&gt;Owned DevOps and SRE for the data platform on AWS EKS, Argo CD, Apache Airflow and OpenMetadata.&lt;/li&gt;" data-pt="&lt;li&gt;Liderei a redução de 68% no custo mensal de Databricks em ambiente multi-tenant, com FinOps e segmentação de custos.&lt;/li&gt;&lt;li&gt;Modernização da plataforma com AWS DMS, S3, Databricks Serverless, dbt e Airflow.&lt;/li&gt;&lt;li&gt;Gestão da plataforma de BI Looker, camada semântica em LookML, MCP Server e agentes de dados.&lt;/li&gt;&lt;li&gt;Criação e manutenção de APIs em Go no AWS Lambda.&lt;/li&gt;&lt;li&gt;DevOps e SRE da plataforma de dados com AWS EKS, Argo CD, Apache Airflow e OpenMetadata.&lt;/li&gt;"><li>Led a 68% reduction in monthly Databricks cost on a multi-tenant platform, rolling out FinOps and cost segmentation.</li><li>Modernized the data platform with AWS DMS, S3, Databricks Serverless, dbt and Airflow.</li><li>Ran the Looker BI platform, a LookML semantic layer, an MCP server and data agents.</li><li>Built and maintained Go APIs on AWS Lambda.</li><li>Owned DevOps and SRE for the data platform on AWS EKS, Argo CD, Apache Airflow and OpenMetadata.</li></ul>
+          </div>
+          <div class="exp-item">
+            <div class="exp-head">
+              <span class="exp-title"><span data-en="Data Architect, AI Specialist, Data Engineer" data-pt="Arquiteto de Dados, Especialista em IA, Engenheiro de Dados">Data Architect, AI Specialist, Data Engineer</span> · Qi Network (Google Cloud Premier Partner)</span>
+              <span class="exp-dates" data-en="Jun 2025 to Oct 2026" data-pt="jun 2025 a out 2026">Jun 2025 to Oct 2026</span>
+            </div>
+            <ul class="exp-desc" data-en="&lt;li&gt;FinOps assessment in a multicloud environment: planned and executed an efficiency plan that cut annual cloud cost by 30%, with architecture audit, consumption governance and Firestore cost reductions.&lt;/li&gt;&lt;li&gt;Data architecture for client projects on GCP, AWS and Azure: data lake, data warehouse and data mesh, with governance.&lt;/li&gt;&lt;li&gt;Generative AI and agents: solutions with Gemini Enterprise, Vertex AI and Databricks; RAG with ADK; MCP; data agents and chatbots with Dialogflow.&lt;/li&gt;&lt;li&gt;Pipelines with Airflow, Dataform and dbt; processing with BigQuery, Dataflow and Spark.&lt;/li&gt;" data-pt="&lt;li&gt;Assessment de FinOps em ambiente multicloud: planejei e executei um plano de eficiência que reduziu em 30% o custo anual de nuvem, com auditoria de arquitetura, governança de consumo e cortes de custo no Firestore.&lt;/li&gt;&lt;li&gt;Arquitetura de dados em projetos de clientes em GCP, AWS e Azure: Data Lake, Data Warehouse e Data Mesh, com governança.&lt;/li&gt;&lt;li&gt;IA generativa e agentes: soluções com Gemini Enterprise, Vertex AI e Databricks; RAG com ADK; MCP; Data Agents e chatbots com Dialogflow.&lt;/li&gt;&lt;li&gt;Pipelines com Airflow, Dataform e dbt; processamento com BigQuery, Dataflow e Spark.&lt;/li&gt;"><li>FinOps assessment in a multicloud environment: planned and executed an efficiency plan that cut annual cloud cost by 30%, with architecture audit, consumption governance and Firestore cost reductions.</li><li>Data architecture for client projects on GCP, AWS and Azure: data lake, data warehouse and data mesh, with governance.</li><li>Generative AI and agents: solutions with Gemini Enterprise, Vertex AI and Databricks; RAG with ADK; MCP; data agents and chatbots with Dialogflow.</li><li>Pipelines with Airflow, Dataform and dbt; processing with BigQuery, Dataflow and Spark.</li></ul>
+          </div>
+          <div class="exp-item">
+            <div class="exp-head">
+              <span class="exp-title"><span data-en="Tech Lead, Staff Software Engineer, Data Platform" data-pt="Tech Lead, Staff Software Engineer, Plataforma de Dados">Tech Lead, Staff Software Engineer, Data Platform</span> · RD Station</span>
               <span class="exp-dates" data-en="Aug 2024 to May 2025" data-pt="ago 2024 a mai 2025">Aug 2024 to May 2025</span>
             </div>
-            <p class="exp-desc" data-en="Data platform maturity assessment, BigQuery editions migration study and real-time architecture design." data-pt="Assessment de maturidade da plataforma de dados, estudo de migração para BigQuery editions e desenho de arquitetura real-time.">Data platform maturity assessment, BigQuery editions migration study and real-time architecture design.</p>
+            <ul class="exp-desc" data-en="&lt;li&gt;Assessed data lake platform maturity and raised the bar for pull request reviews.&lt;/li&gt;&lt;li&gt;Studied the impact of moving from BigQuery on-demand to BigQuery editions.&lt;/li&gt;&lt;li&gt;Designed a real-time architecture for transactional and analytical workloads.&lt;/li&gt;&lt;li&gt;Migrated legacy workloads to the new data lake; maintained Apache Beam pipelines; moved Dataflow Flex Templates built with Bazel to Artifact Registry (Python, Go, Java).&lt;/li&gt;" data-pt="&lt;li&gt;Assessment de maturidade da plataforma de dados (Data Lake) e iniciativas para subir a régua nas revisões de PRs.&lt;/li&gt;&lt;li&gt;Estudo de impacto da migração de BigQuery on-demand para BigQuery editions.&lt;/li&gt;&lt;li&gt;Desenho de arquitetura real-time para os ambientes transacional e analítico.&lt;/li&gt;&lt;li&gt;Migração do legado para o novo Data Lake; manutenção de pipelines Apache Beam; migração de Flex Templates do Dataflow criados com Bazel para o Artifact Registry (Python, Go, Java).&lt;/li&gt;"><li>Assessed data lake platform maturity and raised the bar for pull request reviews.</li><li>Studied the impact of moving from BigQuery on-demand to BigQuery editions.</li><li>Designed a real-time architecture for transactional and analytical workloads.</li><li>Migrated legacy workloads to the new data lake; maintained Apache Beam pipelines; moved Dataflow Flex Templates built with Bazel to Artifact Registry (Python, Go, Java).</li></ul>
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="Senior Data Manager" data-pt="Gerente Sênior de Dados">Senior Data Manager</span> · Acerto</span>
+              <span class="exp-title"><span data-en="Senior Data Manager, Engineering and Platform" data-pt="Gerente Sênior de Dados, Engenharia e Plataforma">Senior Data Manager, Engineering and Platform</span> · Acerto</span>
               <span class="exp-dates" data-en="Mar 2023 to Jul 2024" data-pt="mar 2023 a jul 2024">Mar 2023 to Jul 2024</span>
             </div>
-            <p class="exp-desc" data-en="Built the data engineering team; cut data lake cost by 88% moving from Azure and Databricks to GCP and BigQuery; real-time data for operations." data-pt="Criou o time de engenharia de dados; cortou 88% do custo do data lake migrando de Azure e Databricks para GCP e BigQuery.">Built the data engineering team; cut data lake cost by 88% moving from Azure and Databricks to GCP and BigQuery; real-time data for operations.</p>
+            <ul class="exp-desc" data-en="&lt;li&gt;Built and managed the data engineering team, with 6 engineers and 1 coordinator at different seniority levels.&lt;/li&gt;&lt;li&gt;Cut the data lake monthly cloud cost by 88% by modernizing the architecture and migrating from Azure and Databricks to GCP and BigQuery.&lt;/li&gt;&lt;li&gt;Delivered a real-time architecture for operational decisions, increasing daily conversion and revenue.&lt;/li&gt;&lt;li&gt;Set up self-service analytics per business area and FinOps for GCP and Azure.&lt;/li&gt;&lt;li&gt;Owned performance management (1:1s, reviews, development plans), budget and OKRs.&lt;/li&gt;" data-pt="&lt;li&gt;Criei e geri o time de Engenharia de Dados, com 6 engenheiros e 1 coordenador de diferentes senioridades.&lt;/li&gt;&lt;li&gt;Redução de 88% no custo mensal de cloud do Data Lake, com a modernização da arquitetura e a migração de Azure e Databricks para GCP e BigQuery.&lt;/li&gt;&lt;li&gt;Arquitetura real-time para tomada de decisão da operação, com aumento da conversão diária e crescimento de receita.&lt;/li&gt;&lt;li&gt;Ambiente self-service por área e FinOps em GCP e Azure.&lt;/li&gt;&lt;li&gt;Gestão de desempenho (1:1, avaliações, PDI), orçamento e OKRs.&lt;/li&gt;"><li>Built and managed the data engineering team, with 6 engineers and 1 coordinator at different seniority levels.</li><li>Cut the data lake monthly cloud cost by 88% by modernizing the architecture and migrating from Azure and Databricks to GCP and BigQuery.</li><li>Delivered a real-time architecture for operational decisions, increasing daily conversion and revenue.</li><li>Set up self-service analytics per business area and FinOps for GCP and Azure.</li><li>Owned performance management (1:1s, reviews, development plans), budget and OKRs.</li></ul>
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="Principal Engineer, Data &amp; AI" data-pt="Principal Engineer, Data &amp; AI">Principal Engineer, Data &amp; AI</span> · Avenue Code</span>
+              <span class="exp-title"><span data-en="Data Architect, Principal Data Engineer" data-pt="Arquiteto de Dados, Principal Data Engineer">Data Architect, Principal Data Engineer</span> · Avenue Code</span>
               <span class="exp-dates" data-en="Aug 2021 to Feb 2023" data-pt="ago 2021 a fev 2023">Aug 2021 to Feb 2023</span>
             </div>
-            <p class="exp-desc" data-en="Data lake and lakehouse architectures for clients in several industries; led MLOps teams and mentored data engineers." data-pt="Arquiteturas de data lake e lakehouse para clientes de vários setores; liderou times de MLOps e mentorou engenheiros de dados.">Data lake and lakehouse architectures for clients in several industries; led MLOps teams and mentored data engineers.</p>
+            <ul class="exp-desc" data-en="&lt;li&gt;Helped build the data practice: technical mentor for data engineers, reference for best practices, and architect of data lake and lakehouse platforms for clients in several industries.&lt;/li&gt;&lt;li&gt;AI architect for data and machine learning projects, leading MLOps teams.&lt;/li&gt;&lt;li&gt;Worked on client projects and on several engagements as a partner engineer with Google Cloud Professional Services.&lt;/li&gt;&lt;li&gt;Ran technical interviews for hiring, 1:1s and career plans for data engineers.&lt;/li&gt;" data-pt="&lt;li&gt;Atuei na construção da área de dados: mentor técnico de engenheiros de dados, referência em boas práticas e arquiteto de Data Lake e Lakehouse para clientes de diversos setores.&lt;/li&gt;&lt;li&gt;Arquiteto de IA em projetos de dados e Machine Learning, liderando times de MLOps.&lt;/li&gt;&lt;li&gt;Atuação em projetos de clientes e em vários projetos como partner engineer do Google Cloud Professional Services.&lt;/li&gt;&lt;li&gt;Avaliação técnica em contratações, 1:1 e planos de carreira de engenheiros de dados.&lt;/li&gt;"><li>Helped build the data practice: technical mentor for data engineers, reference for best practices, and architect of data lake and lakehouse platforms for clients in several industries.</li><li>AI architect for data and machine learning projects, leading MLOps teams.</li><li>Worked on client projects and on several engagements as a partner engineer with Google Cloud Professional Services.</li><li>Ran technical interviews for hiring, 1:1s and career plans for data engineers.</li></ul>
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="Data Architect" data-pt="Arquiteto de Dados">Data Architect</span> · Engineering</span>
+              <span class="exp-title"><span data-en="Senior Data Architect, GCP and Hadoop" data-pt="Arquiteto de Dados Sênior, GCP e Hadoop">Senior Data Architect, GCP and Hadoop</span> · Engineering</span>
               <span class="exp-dates" data-en="Oct 2020 to Aug 2021" data-pt="out 2020 a ago 2021">Oct 2020 to Aug 2021</span>
             </div>
-            <p class="exp-desc" data-en="Big data solutions on Hadoop and Google Cloud, including a large migration program delivered with Google Cloud Professional Services." data-pt="Soluções de big data em Hadoop e Google Cloud, incluindo um grande programa de migração entregue com o Google Cloud Professional Services.">Big data solutions on Hadoop and Google Cloud, including a large migration program delivered with Google Cloud Professional Services.</p>
+            <ul class="exp-desc" data-en="&lt;li&gt;Lead architect of Sabesp Integra, a unified data and AI solution with machine learning for Sabesp, Brazil&#x27;s largest water utility.&lt;/li&gt;&lt;li&gt;Technical Program Manager and Strategic Cloud Engineer with Google Cloud Professional Services (Jan 2021 to May 2021) on the largest big data migration in Latin America, 40 PB: a program of 4 projects and more than 200 people across the client and consulting firms, communicating with C-level and each project lead.&lt;/li&gt;&lt;li&gt;Stack: Hadoop, Hive, HBase, Spark, Dataproc, Dataflow, Data Fusion, BigQuery, Cloud Storage, Pub/Sub, Airflow, Kubernetes.&lt;/li&gt;" data-pt="&lt;li&gt;Arquiteto responsável pelo Sabesp Integra, solução de dados unificados e IA com Machine Learning para a Sabesp.&lt;/li&gt;&lt;li&gt;Technical Program Manager e Strategic Cloud Engineer alocado no Google Cloud Professional Services (jan 2021 a mai 2021) na maior migração de Big Data da América Latina, 40 PB: programa de 4 projetos com mais de 200 pessoas entre cliente e consultorias, com comunicação com C-level e líderes de cada projeto.&lt;/li&gt;&lt;li&gt;Stack: Hadoop, Hive, HBase, Spark, Dataproc, Dataflow, Data Fusion, BigQuery, Cloud Storage, Pub/Sub, Airflow, Kubernetes.&lt;/li&gt;"><li>Lead architect of Sabesp Integra, a unified data and AI solution with machine learning for Sabesp, Brazil's largest water utility.</li><li>Technical Program Manager and Strategic Cloud Engineer with Google Cloud Professional Services (Jan 2021 to May 2021) on the largest big data migration in Latin America, 40 PB: a program of 4 projects and more than 200 people across the client and consulting firms, communicating with C-level and each project lead.</li><li>Stack: Hadoop, Hive, HBase, Spark, Dataproc, Dataflow, Data Fusion, BigQuery, Cloud Storage, Pub/Sub, Airflow, Kubernetes.</li></ul>
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="Principal Data Engineer" data-pt="Principal Data Engineer">Principal Data Engineer</span> · Prodap</span>
+              <span class="exp-title"><span data-en="Senior Data Engineer, Principal Data Engineer" data-pt="Engenheiro de Dados Sênior, Principal Data Engineer">Senior Data Engineer, Principal Data Engineer</span> · Prodap</span>
               <span class="exp-dates" data-en="Mar 2019 to Oct 2020" data-pt="mar 2019 a out 2020">Mar 2019 to Oct 2020</span>
             </div>
-            <p class="exp-desc" data-en="Designed the data architecture and led the AWS to Google Cloud migration of the company's livestock data platform." data-pt="Desenhou a arquitetura de dados e liderou a migração de AWS para Google Cloud da plataforma de dados pecuários.">Designed the data architecture and led the AWS to Google Cloud migration of the company's livestock data platform.</p>
+            <ul class="exp-desc" data-en="&lt;li&gt;Designed the whole data architecture (Spark, Dataproc, BigQuery, Dataflow, Cloud Storage, Airflow) and led the migration from AWS to Google Cloud of the company&#x27;s livestock data platform.&lt;/li&gt;&lt;li&gt;Led data engineering and BI; built Spark and Apache Beam jobs, BigQuery models and Airflow orchestration; owned data quality, security and monitoring.&lt;/li&gt;&lt;li&gt;Introduced DataOps and agile practices in data projects.&lt;/li&gt;" data-pt="&lt;li&gt;Desenho de toda a arquitetura de dados (Spark, Dataproc, BigQuery, Dataflow, Cloud Storage, Airflow) e liderança da migração de AWS para Google Cloud da plataforma de dados de pecuária.&lt;/li&gt;&lt;li&gt;Liderança técnica em Engenharia de Dados e BI; jobs Spark e Apache Beam, modelagem no BigQuery e orquestração com Airflow; qualidade, segurança e monitoramento dos dados.&lt;/li&gt;&lt;li&gt;Implantação de DataOps e agilidade nos projetos de dados.&lt;/li&gt;"><li>Designed the whole data architecture (Spark, Dataproc, BigQuery, Dataflow, Cloud Storage, Airflow) and led the migration from AWS to Google Cloud of the company's livestock data platform.</li><li>Led data engineering and BI; built Spark and Apache Beam jobs, BigQuery models and Airflow orchestration; owned data quality, security and monitoring.</li><li>Introduced DataOps and agile practices in data projects.</li></ul>
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="Senior BI Analyst" data-pt="Analista de BI Sênior">Senior BI Analyst</span> · BySat</span>
+              <span class="exp-title"><span data-en="Senior Business Intelligence Analyst" data-pt="Analista de Business Intelligence Sênior">Senior Business Intelligence Analyst</span> · BySat</span>
               <span class="exp-dates" data-en="Aug 2018 to Mar 2019" data-pt="ago 2018 a mar 2019">Aug 2018 to Mar 2019</span>
             </div>
-            <p class="exp-desc" data-en="IoT analytics architecture, data warehouse and data lake, on-premises Hadoop cluster." data-pt="Arquitetura analítica de IoT, data warehouse e data lake, cluster Hadoop on-premises.">IoT analytics architecture, data warehouse and data lake, on-premises Hadoop cluster.</p>
+            <ul class="exp-desc" data-en="&lt;li&gt;Designed the big data and IoT analytics architecture, the data warehouse and data lake, and deployed an on-premises Hadoop cluster.&lt;/li&gt;&lt;li&gt;Built ETL with Talend, data profiling and quality with Tableau Prep, and dashboards on Tableau Server.&lt;/li&gt;" data-pt="&lt;li&gt;Arquitetura de Big Data e analítica de IoT, Data Warehouse e Data Lake, e implantação de cluster Hadoop on-premise.&lt;/li&gt;&lt;li&gt;ETL com Talend, data profiling e data quality com Tableau Prep e dashboards no Tableau Server.&lt;/li&gt;"><li>Designed the big data and IoT analytics architecture, the data warehouse and data lake, and deployed an on-premises Hadoop cluster.</li><li>Built ETL with Talend, data profiling and quality with Tableau Prep, and dashboards on Tableau Server.</li></ul>
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="BI Analyst and Python Developer" data-pt="Analista de BI e Dev Python">BI Analyst and Python Developer</span> · Freelance</span>
+              <span class="exp-title"><span data-en="Data Architect and DataOps Consultant" data-pt="Arquiteto de Dados e Consultor de DataOps">Data Architect and DataOps Consultant</span> · Dexadata</span>
+              <span class="exp-dates" data-en="Jan 2018 to Jan 2026" data-pt="jan 2018 a jan 2026">Jan 2018 to Jan 2026</span>
+            </div>
+            <ul class="exp-desc" data-en="&lt;li&gt;Independent consulting on AI solution design, data strategy, Google Cloud, data lakes, lakehouses, data mesh, vector databases and RAG.&lt;/li&gt;" data-pt="&lt;li&gt;Consultoria como PJ em desenho de soluções de IA, estratégia de dados, Google Cloud, Data Lakes, Lakehouses, Data Mesh, Vector Databases e RAG.&lt;/li&gt;"><li>Independent consulting on AI solution design, data strategy, Google Cloud, data lakes, lakehouses, data mesh, vector databases and RAG.</li></ul>
+          </div>
+          <div class="exp-item">
+            <div class="exp-head">
+              <span class="exp-title"><span data-en="BI Analyst and Python Developer" data-pt="Analista de BI e Desenvolvedor Python">BI Analyst and Python Developer</span> · Freelance</span>
               <span class="exp-dates" data-en="Nov 2014 to Jul 2018" data-pt="nov 2014 a jul 2018">Nov 2014 to Jul 2018</span>
             </div>
           </div>
@@ -640,8 +576,62 @@
           </div>
           <div class="exp-item">
             <div class="exp-head">
-              <span class="exp-title"><span data-en="IT Technician to Business Owner" data-pt="Técnico a Empresário">IT Technician to Business Owner</span> · Astecon, Tradição, Neotec</span>
-              <span class="exp-dates" data-en="Aug 2004 to Dec 2014" data-pt="ago 2004 a dez 2014">Aug 2004 to Dec 2014</span>
+              <span class="exp-title"><span data-en="Owner, IT services" data-pt="Proprietário, serviços de TI">Owner, IT services</span> · Neotec</span>
+              <span class="exp-dates" data-en="Jan 2009 to Dec 2014" data-pt="jan 2009 a dez 2014">Jan 2009 to Dec 2014</span>
+            </div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-head">
+              <span class="exp-title"><span data-en="IT Technician" data-pt="Técnico em Informática">IT Technician</span> · Astecon</span>
+              <span class="exp-dates" data-en="Aug 2004 to Jun 2008" data-pt="ago 2004 a jun 2008">Aug 2004 to Jun 2008</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. SELECTED ENTERPRISE CASE STUDIES & MEASURABLE IMPACT -->
+      <section class="section no-print">
+        <h2 class="section-title" data-en="Selected Case Studies" data-pt="Casos Selecionados">
+          Selected Case Studies
+        </h2>
+        <div class="grid-2">
+          <div class="card">
+            <div>
+              <div class="card-tag" data-en="FinOps &amp; Cloud Migration · Brazilian Fintech" data-pt="FinOps &amp; Migração Cloud · Fintech Brasileira">FinOps &amp; Cloud Migration · Brazilian Fintech</div>
+              <h3 data-en="88% Data Lake Cost Reduction (Azure and Databricks to BigQuery)" data-pt="Redução de 88% em Custos de Data Lake (Azure e Databricks para BigQuery)">88% Data Lake Cost Reduction (Azure and Databricks to BigQuery)</h3>
+              <p data-en="Architected and led the migration of an enterprise Data Lake from Azure and Databricks to Google BigQuery at a Brazilian Fintech, achieving an 88% reduction in monthly cloud cost while improving query SLA and data governance." data-pt="Projetou e liderou a migração de um Data Lake corporativo de Azure e Databricks para Google BigQuery em uma Fintech brasileira, alcançando 88% de redução no custo mensal de cloud com ganho de SLA e governança.">
+                Architected and led the migration of an enterprise Data Lake from Azure and Databricks to Google BigQuery at a Brazilian Fintech, achieving an <strong>88% reduction</strong> in monthly cloud cost while improving query SLA and data governance.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag" data-en="FinOps &amp; Platform Modernization · Databricks" data-pt="FinOps &amp; Modernização de Plataforma · Databricks">FinOps &amp; Platform Modernization · Databricks</div>
+              <h3 data-en="68% Databricks Cost Reduction with FinOps" data-pt="Redução de 68% em Custos Databricks com FinOps">68% Databricks Cost Reduction with FinOps</h3>
+              <p data-en="Cut monthly Databricks cost by 68% on a multi-tenant data platform by rolling out FinOps with per-tenant cost segmentation, while modernizing it with AWS DMS, S3, Databricks Serverless, dbt and Airflow." data-pt="Reduziu 68% do custo mensal de Databricks em uma plataforma de dados multi-tenant com FinOps e segmentação de custos por tenant, modernizando a plataforma com AWS DMS, S3, Databricks Serverless, dbt e Airflow.">
+                Cut monthly Databricks cost by <strong>68%</strong> on a multi-tenant data platform by rolling out FinOps with per-tenant cost segmentation, while modernizing it with AWS DMS, S3, Databricks Serverless, dbt and Airflow.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag" data-en="LatAm-Scale Program &amp; Google PSO" data-pt="Programa Escala LatAm &amp; Google PSO">LatAm-Scale Program &amp; Google PSO</div>
+              <h3 data-en="40 PB Big Data Migration with Google PSO" data-pt="Migração de Big Data de 40 PB com o Google PSO">40 PB Big Data Migration with Google PSO</h3>
+              <p data-en="As a partner engineer with Google Cloud Professional Services (PSO), worked as Strategic Cloud Engineer and Technical Program Manager on the largest big data migration in Latin America, a program of 4 projects and more than 200 people, moving 40 PB from Hadoop to Google Cloud with Dataproc, Dataflow, Data Fusion, BigQuery and Pub/Sub, then on further PSO engagements in Brazil." data-pt="Como partner engineer do Google Cloud Professional Services (PSO), atuou como Strategic Cloud Engineer e Technical Program Manager na maior migração de big data da América Latina, um programa de 4 projetos com mais de 200 pessoas, movendo 40 PB de Hadoop para o Google Cloud com Dataproc, Dataflow, Data Fusion, BigQuery e Pub/Sub, e depois em outros projetos do PSO no Brasil.">
+                As a partner engineer with <strong>Google Cloud Professional Services (PSO)</strong>, worked as Strategic Cloud Engineer and Technical Program Manager on the largest big data migration in Latin America, a program of 4 projects and more than 200 people, moving <strong>40 PB</strong> from Hadoop to Google Cloud with Dataproc, Dataflow, Data Fusion, BigQuery and Pub/Sub, then on further PSO engagements in Brazil.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag" data-en="Greenfield AgTech Platform · European M&amp;A Exit" data-pt="Plataforma AgTech Greenfield · Aquisição Europeia (M&amp;A)">Greenfield AgTech Platform · European M&amp;A Exit</div>
+              <h3 data-en="Americas' Largest Livestock Data Lake, then a European Acquisition" data-pt="Maior Data Lake de Pecuária das Américas e Aquisição Europeia">Americas' Largest Livestock Data Lake, then a European Acquisition</h3>
+              <p data-en="Architected from scratch an AgTech Data Lake on AWS and subsequently led its migration to GCP, establishing the largest livestock data platform in the Americas, driving revenue growth and enabling the company's acquisition by a European group." data-pt="Construiu do zero um Data Lake na AWS no setor de agropecuária e posteriormente liderou sua migração para o GCP, consolidando a maior base de dados de pecuária das Américas, alavancando as receitas da empresa brasileira e viabilizando sua aquisição por um grupo europeu.">
+                Architected from scratch an AgTech Data Lake on AWS and subsequently led its migration to GCP, establishing the largest livestock data platform in the Americas, driving revenue growth and enabling the company's acquisition by a European group.
+              </p>
             </div>
           </div>
         </div>
@@ -649,8 +639,8 @@
 
       <!-- 05. OPEN-SOURCE & SYSTEMS ARCHITECTURE -->
       <section class="section">
-        <h2 class="section-title" data-en="Open-Source &amp; Systems Architecture" data-pt="Open Source &amp; Arquitetura de Sistemas">
-          Open-Source &amp; Systems Architecture
+        <h2 class="section-title" data-en="Open Source" data-pt="Open Source">
+          Open Source
         </h2>
         <div class="grid-3">
           <div class="card">
@@ -683,7 +673,7 @@
 
           <div class="card">
             <div>
-              <div class="card-tag" data-en="dexadata / dexaflow · Creator &amp; Principal Architect" data-pt="dexadata / dexaflow · Criador &amp; Principal Architect">dexadata / dexaflow · Creator &amp; Principal Architect</div>
+              <div class="card-tag" data-en="dexadata / dexaflow · Creator &amp; Principal Engineer" data-pt="dexadata / dexaflow · Criador &amp; Principal Engineer">dexadata / dexaflow · Creator &amp; Principal Engineer</div>
               <h3 data-en="Dexaflow: Airflow-Compatible Orchestrator in Go" data-pt="Dexaflow: Orquestrador Compatível com Airflow em Go">Dexaflow: Airflow-Compatible Orchestrator in Go</h3>
               <p data-en="Re-engineered Apache Airflow's scheduling and REST/UI control plane into a single Go binary, eliminating Python GIL bottlenecks while providing Kubernetes pod-per-task isolation and GitOps-native DAGs." data-pt="Reengenharia do orquestrador Apache Airflow em Go em um control plane de binário único, eliminando gargalos de GIL do Python com isolamento pod-per-task no Kubernetes e DAGs GitOps.">
                 Re-engineered Apache Airflow's scheduling and REST/UI control plane into a single Go binary, eliminating Python GIL bottlenecks while providing Kubernetes pod-per-task isolation and GitOps-native DAGs.
@@ -697,18 +687,43 @@
         </div>
       </section>
 
-      <!-- 06. AWARDS, COMMUNITY SPEAKING & LANGUAGES -->
+      <!-- 06. CERTIFICATIONS -->
       <section class="section">
-        <h2 class="section-title" data-en="Awards, Community Speaking &amp; Languages" data-pt="Reconhecimentos, Comunidade, Palestras &amp; Idiomas">
-          Awards, Community Speaking &amp; Languages
+        <h2 class="section-title" data-en="Certifications" data-pt="Certificações">Certifications</h2>
+        <ul class="plain-list">
+          <li data-en="Google Cloud Professional Data Engineer, Jan 2020, valid through Jan 2028" data-pt="Google Cloud Professional Data Engineer, jan 2020, válida até jan 2028">Google Cloud Professional Data Engineer, Jan 2020, valid through Jan 2028</li>
+          <li data-en="Google Cloud Professional Cloud Architect, Nov 2020, valid through Nov 2027" data-pt="Google Cloud Professional Cloud Architect, nov 2020, válida até nov 2027">Google Cloud Professional Cloud Architect, Nov 2020, valid through Nov 2027</li>
+          <li data-en="Google Cloud Professional Machine Learning Engineer, Dec 2022, valid through Dec 2026" data-pt="Google Cloud Professional Machine Learning Engineer, dez 2022, válida até dez 2026">Google Cloud Professional Machine Learning Engineer, Dec 2022, valid through Dec 2026</li>
+          <li data-en="Google Cloud Professional Cloud DevOps Engineer, Dec 2022, valid through Dec 2026" data-pt="Google Cloud Professional Cloud DevOps Engineer, dez 2022, válida até dez 2026">Google Cloud Professional Cloud DevOps Engineer, Dec 2022, valid through Dec 2026</li>
+          <li data-en="Google Cloud Associate Cloud Engineer, Jul 2020, valid through Jul 2028" data-pt="Google Cloud Associate Cloud Engineer, jul 2020, válida até jul 2028">Google Cloud Associate Cloud Engineer, Jul 2020, valid through Jul 2028</li>
+          <li data-en="Google Cloud Associate Data Practitioner, Nov 2024, valid through Nov 2027" data-pt="Google Cloud Associate Data Practitioner, nov 2024, válida até nov 2027">Google Cloud Associate Data Practitioner, Nov 2024, valid through Nov 2027</li>
+        </ul>
+      </section>
+
+      <!-- 07. EDUCATION -->
+      <section class="section">
+        <h2 class="section-title" data-en="Education" data-pt="Formação Acadêmica">Education</h2>
+        <ul class="plain-list">
+          <li data-en="Postgraduate specialization, Business Intelligence, PUC Minas, 2016" data-pt="Pós-graduação em Business Intelligence, PUC Minas, 2016">Postgraduate specialization, Business Intelligence, PUC Minas, 2016</li>
+          <li data-en="Technology degree, Internet Systems, Faculdades Promove, 2014" data-pt="Tecnólogo em Sistemas para Internet, Faculdades Promove, 2014">Technology degree, Internet Systems, Faculdades Promove, 2014</li>
+          <li data-en="Database technology program, Faculdade Inforium de Tecnologia, 2008 to 2010" data-pt="Banco de Dados, Faculdade Inforium de Tecnologia, 2008 a 2010">Database technology program, Faculdade Inforium de Tecnologia, 2008 to 2010</li>
+          <li data-en="Data Analyst Nanodegree, Udacity, 2017" data-pt="Nanodegree em Análise de Dados, Udacity, 2017">Data Analyst Nanodegree, Udacity, 2017</li>
+          <li data-en="Data Manager 5.0 executive program, Strides Tech Community, 2025" data-pt="Programa executivo Data Manager 5.0, Strides Tech Community, 2025">Data Manager 5.0 executive program, Strides Tech Community, 2025</li>
+        </ul>
+      </section>
+
+      <!-- 08. AWARDS, COMMUNITY SPEAKING & LANGUAGES -->
+      <section class="section">
+        <h2 class="section-title" data-en="Awards, Community and Languages" data-pt="Reconhecimentos, Comunidade e Idiomas">
+          Awards, Community and Languages
         </h2>
         <div class="grid-3">
           <div class="card">
             <div>
               <div class="card-tag" data-en="Google Recognition" data-pt="Reconhecimento Oficial Google">Google Recognition</div>
-              <h3 data-en="Google Developer Expert (Cloud &amp; AI) &amp; Gemini Feedback" data-pt="Google Developer Expert (Cloud &amp; AI) &amp; Feedback Gemini">Google Developer Expert (Cloud &amp; AI) &amp; Gemini Feedback</h3>
-              <p data-en="Official Google Developer Expert in Cloud &amp; AI and active contributor in Google's early-access Gemini product feedback loops." data-pt="Google Developer Expert oficial em Cloud &amp; AI e colaborador ativo nos ciclos de feedback de produto do ecossistema Gemini.">
-                Official Google Developer Expert in Cloud &amp; AI and active contributor in Google's early-access Gemini product feedback loops.
+              <h3 data-en="Google Developer Expert, Cloud AI &amp; Google Cloud Ambassador" data-pt="Google Developer Expert, Cloud AI &amp; Google Cloud Ambassador">Google Developer Expert, Cloud AI &amp; Google Cloud Ambassador</h3>
+              <p data-en="Google Developer Expert in Cloud AI since Aug 2026 and Google Cloud Ambassador in Data &amp; Analytics since Dec 2026." data-pt="Google Developer Expert em Cloud AI desde ago 2026 e Google Cloud Ambassador em Data &amp; Analytics desde dez 2026.">
+                Google Developer Expert in Cloud AI since Aug 2026 and Google Cloud Ambassador in Data &amp; Analytics since Dec 2026.
               </p>
             </div>
             <div class="card-footer">
@@ -719,9 +734,9 @@
           <div class="card">
             <div>
               <div class="card-tag" data-en="Speaking &amp; Mentorship" data-pt="Palestras, Comunidade &amp; Mentoria">Speaking &amp; Mentorship</div>
-              <h3 data-en="TDC · DevFest BH · Data Science Academy" data-pt="TDC · DevFest BH · Data Science Academy">TDC · DevFest BH · Data Science Academy</h3>
-              <p data-en="Speaker at The Developers Conference (TDC) and DevFest BH; Organizer &amp; Speaker at Data Analytics Meetup; Technical Mentor at Data Science Academy." data-pt="Palestrante no The Developers Conference (TDC) e DevFest BH; Organizador e Palestrante do Data Analytics Meetup; Mentor na Data Science Academy.">
-                Speaker at <strong>The Developers Conference (TDC)</strong> and <strong>DevFest BH</strong>; Organizer &amp; Speaker at <strong>Data Analytics Meetup</strong>; Technical Mentor at <strong>Data Science Academy</strong>.
+              <h3 data-en="DevFest · TDC · Data Science Academy" data-pt="DevFest · TDC · Data Science Academy">DevFest · TDC · Data Science Academy</h3>
+              <p data-en="Speaker at DevFest BH, DevFest Cerrado, DevFest Carajás and The Developers Conference (TDC); Organizer &amp; Speaker at Data Analytics Meetup; Technical Mentor at Data Science Academy." data-pt="Palestrante no DevFest BH, DevFest Cerrado, DevFest Carajás e no The Developers Conference (TDC); Organizador e Palestrante do Data Analytics Meetup; Mentor na Data Science Academy.">
+                Speaker at <strong>DevFest BH, DevFest Cerrado, DevFest Carajás</strong> and <strong>The Developers Conference (TDC)</strong>; Organizer &amp; Speaker at <strong>Data Analytics Meetup</strong>; Technical Mentor at <strong>Data Science Academy</strong>.
               </p>
             </div>
           </div>

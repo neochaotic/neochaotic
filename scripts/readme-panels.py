@@ -71,7 +71,7 @@ card('oss-adk-go', eyebrow='OPEN SOURCE', title='Google ADK for Go', tags=None,
      desc='Proposed a Firestore session service for serverless agent deployments.',
      foot='Pull request #2058', chip='In review', **OSS)
 card('community', 1000, 172, 'COMMUNITY', 'Speaker, organizer and mentor', None,
-     'Speaker at The Developers Conference (TDC) and DevFest BH. Organizer of the Data Analytics Meetup and mentor at Data Science Academy.',
+     'Google Cloud Ambassador, Data & Analytics. Speaker at DevFest BH, Cerrado and Carajás and at TDC. Organizer of the Data Analytics Meetup and mentor at Data Science Academy.',
      '', desc_size=15, title_size=22)
 print('ok')
 
