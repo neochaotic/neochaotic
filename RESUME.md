@@ -132,8 +132,8 @@ Staff/Principal Engineer for data platforms and AI on Google Cloud. A data and s
 
 - Google Cloud Professional Data Engineer · Jan 2020, valid through Jan 2028
 - Google Cloud Professional Cloud Architect · Nov 2020, valid through Nov 2027
-- Google Cloud Professional Machine Learning Engineer · Dec 2022, valid through Dec 2026
-- Google Cloud Professional Cloud DevOps Engineer · Dec 2022, valid through Dec 2026
+- Google Cloud Professional Machine Learning Engineer · Dec 2022, valid through Dec 2027
+- Google Cloud Professional Cloud DevOps Engineer · Dec 2022, valid through Dec 2027
 - Google Cloud Associate Cloud Engineer · Jul 2020, valid through Jul 2028
 - Google Cloud Associate Data Practitioner · Nov 2024, valid through Nov 2027
 
