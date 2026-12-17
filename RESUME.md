@@ -125,7 +125,7 @@ Staff/Principal Engineer for data platforms and AI on Google Cloud. A data and s
 
 - Dexaflow (creator): Apache Airflow compatible workflow orchestrator with a Go control plane, the Airflow UI and REST API, one Kubernetes pod per task, weekly releases. [github.com/dexadata/dexaflow](https://github.com/dexadata/dexaflow)
 - OpenMetadata: merged pull request [#32065](https://github.com/open-metadata/OpenMetadata/pull/32065), keeps user sessions alive when the browser service worker fails (2026). Reported a Unity Catalog ingestion gap for BROWSE-only objects ([#33505](https://github.com/open-metadata/OpenMetadata/issues/33505)).
-- Google ADK for Go: proposed a Firestore session service for serverless agent deployments (pull request [#2058](https://github.com/google/adk-go/pull/2058), under review).
+- Google ADK for Go: designed and built the Firestore session service, compatible with adk-python sessions (pull requests [#2058](https://github.com/google/adk-go/pull/2058) and [#2818](https://github.com/google/adk-go/pull/2818), merged; released in [v2.10.0](https://github.com/google/adk-go/releases/tag/v2.10.0)).
 - Apache Airflow: reported Airflow 3 UI state bugs, fixed upstream ([#67883](https://github.com/apache/airflow/issues/67883), [#67884](https://github.com/apache/airflow/issues/67884)).
 
 ## Certifications
