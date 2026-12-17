@@ -656,21 +656,21 @@
         <ul class="plain-list print-only">
           <li data-en="Dexaflow (creator): Apache Airflow compatible workflow orchestrator in Go, with the Airflow UI and REST API and one Kubernetes pod per task. github.com/dexadata/dexaflow" data-pt="Dexaflow (criador): orquestrador de workflows em Go compatível com o Apache Airflow, com a UI e a API REST do Airflow e um pod Kubernetes por tarefa. github.com/dexadata/dexaflow">Dexaflow (creator): Apache Airflow compatible workflow orchestrator in Go, with the Airflow UI and REST API and one Kubernetes pod per task. github.com/dexadata/dexaflow</li>
           <li data-en="OpenMetadata: reported (#32063) and fixed (pull request #32065, merged) a login dropped when the browser service worker fails; reported a Unity Catalog ingestion gap (#33505)." data-pt="OpenMetadata: reportei (#32063) e corrigi (pull request #32065, mergeado) o login perdido quando o service worker do navegador falha; reportei uma lacuna de ingestão do Unity Catalog (#33505).">OpenMetadata: reported (#32063) and fixed (pull request #32065, merged) a login dropped when the browser service worker fails; reported a Unity Catalog ingestion gap (#33505).</li>
-          <li data-en="Google ADK for Go: proposed a Firestore session service for serverless agent deployments (PR #2058, under review)." data-pt="Google ADK para Go: propus um serviço de sessão em Firestore para agentes em ambiente serverless (pull request #2058, em revisão).">Google ADK for Go: proposed a Firestore session service for serverless agent deployments (PR #2058, under review).</li>
+          <li data-en="Google ADK for Go: designed and built the Firestore session service, compatible with adk-python sessions (PRs #2058 and #2818, merged; released in v2.10.0)." data-pt="Google ADK para Go: projetei e desenvolvi o serviço de sessão em Firestore, compatível com as sessões do adk-python (pull requests #2058 e #2818, mergeados; lançado na v2.10.0).">Google ADK for Go: designed and built the Firestore session service, compatible with adk-python sessions (PRs #2058 and #2818, merged; released in v2.10.0).</li>
           <li data-en="Apache Airflow: reported two Airflow 3 UI bugs, both fixed upstream (#67883, #67884)." data-pt="Apache Airflow: reportei dois bugs de UI do Airflow 3, ambos corrigidos upstream (#67883, #67884).">Apache Airflow: reported two Airflow 3 UI bugs, both fixed upstream (#67883, #67884).</li>
         </ul>
         <div class="grid-3 no-print">
           <div class="card">
             <div>
-              <div class="card-tag" data-en="google / adk-go · Proposed upstream" data-pt="google / adk-go · Proposta upstream">google / adk-go · Proposed upstream</div>
+              <div class="card-tag" data-en="google / adk-go · Merged upstream" data-pt="google / adk-go · Mergeado upstream">google / adk-go · Merged upstream</div>
               <h3 data-en="Firestore Session Service for Google ADK Go v2" data-pt="Serviço de Sessão em Firestore para o Google ADK Go v2">Firestore Session Service for Google ADK Go v2</h3>
-              <p data-en="Proposed a Firestore-backed session service, google.golang.org/adk/session/firestore (PR #2058 under review, issue #2057), for durable HITL agent pause and resume on serverless GCP stacks, with optimistic concurrency control and 91.4% test coverage." data-pt="Propôs um serviço de sessão em Firestore, google.golang.org/adk/session/firestore (PR #2058 em revisão, issue #2057), para pausa e retomada durável de agentes HITL em stacks serverless GCP, com controle de concorrência otimista e 91.4% de cobertura de testes.">
-                Proposed a Firestore-backed session service, <code>google.golang.org/adk/session/firestore</code> (PR #2058 under review, issue #2057), for durable HITL agent pause and resume on serverless GCP stacks, with optimistic concurrency control and 91.4% test coverage.
+              <p data-en="Designed and built google.golang.org/adk/v2/session/firestore (PRs #2058 and #2818, issue #2057), a Firestore session service that reads and writes the same documents as adk-python, so Go and Python agents share sessions. Transactions, per-session locking and optimistic concurrency; released in adk-go v2.10.0." data-pt="Projetou e desenvolveu google.golang.org/adk/v2/session/firestore (PRs #2058 e #2818, issue #2057), um serviço de sessão em Firestore que lê e grava os mesmos documentos do adk-python, para agentes em Go e Python compartilharem sessões. Transações, lock por sessão e concorrência otimista; lançado no adk-go v2.10.0.">
+                Designed and built <code>google.golang.org/adk/v2/session/firestore</code> (PRs #2058 and #2818, issue #2057), a Firestore session service that reads and writes the same documents as adk-python, so Go and Python agents share sessions. Transactions, per-session locking and optimistic concurrency; released in adk-go <strong>v2.10.0</strong>.
               </p>
             </div>
             <div class="card-footer">
-              <span>Go 1.26 · Firestore · gRPC</span>
-              <a class="ext" href="https://github.com/google/adk-go/pull/2058" target="_blank" rel="noopener">github.com/google/adk-go/pull/2058</a>
+              <span>Go · Firestore · adk-python</span>
+              <a class="ext" href="https://github.com/google/adk-go/releases/tag/v2.10.0" target="_blank" rel="noopener">adk-go v2.10.0</a>
             </div>
           </div>
 
